@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คุณเหมาะกับเกมอะไร? - Gaming Personality Quiz</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css_question.css">
+</head>
+
+<body>
+    <div class="quiz-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <div class="badge"><i class="fa-solid fa-gamepad"></i> Game Finder Quiz</div>
+            <h1>คุณเป็นคนสไตล์ไหน<br><span class="highlight">เหมาะกับเกมอะไร?</span></h1>
+            <p class="subtitle">ตอบคำถามสั้นๆ 5 ข้อ เพื่อค้นหาเกมที่ใช่ที่สุดสำหรับสไตล์การเล่นของคุณ!</p>
+            
+            <div class="features-preview">
+                <div class="feature-item"><i class="fa-solid fa-bolt"></i> 5 คำถามกระชับ</div>
+                <div class="feature-item"><i class="fa-solid fa-bullseye"></i> วิเคราะห์แม่นยำ</div>
+                <div class="feature-item"><i class="fa-solid fa-trophy"></i> แนะนำเกมสุดฮิต</div>
+            </div>
+
+            <button id="start-btn" class="btn btn-primary btn-large">
+                <span>เริ่มทำแบบทดสอบ</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-info">
+                    <span id="question-count">คำถามที่ 1 จาก 5</span>
+                    <span id="progress-percent">20%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div id="progress-bar" class="progress-bar-fill" style="width: 20%;"></div>
+                </div>
+            </div>
+
+            <div class="question-box">
+                <h2 id="question-title">ข้อความคำถามจะแสดงที่นี่</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be generated dynamically by JS -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <div class="result-badge"><i class="fa-solid fa-sparkles"></i> ผลการวิเคราะห์ของคุณ</div>
+            <p class="result-subtitle">เกมที่ใช่ที่สุดสำหรับคุณคือ...</p>
+            
+            <div class="game-card">
+                <div class="game-icon-box" id="result-icon-box">
+                    <i id="result-icon" class="fa-solid fa-dragon"></i>
+                </div>
+                <div class="match-rate" id="match-rate">🔥 ตรงกับคุณ 98%</div>
+                <h2 id="game-title" class="game-title">ชื่อเกม</h2>
+                <div id="game-genre" class="genre-badge">ประเภทเกม</div>
+                <p id="game-desc" class="game-desc">รายละเอียดคำอธิบายเกี่ยวกับตัวเกมว่าเหมาะกับไลฟ์สไตล์แบบไหน</p>
+                
+                <div class="game-tags" id="game-tags">
+                    <!-- Dynamic tags -->
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button id="restart-btn" class="btn btn-secondary">
+                    <i class="fa-solid fa-rotate-left"></i> ทำแบบทดสอบอีกครั้ง
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js_question.js"></script>
+</body>
+
+</html>
